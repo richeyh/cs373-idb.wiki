@@ -1,13 +1,15 @@
 # Welcome to the IBDB wiki!
 
 ## Brought to you by The BookSweepers!
+
 Meet the team!
+
 | Member                  | GitHub      |
-|-------------------------|-------------|
+| ----------------------- | ----------- |
 | Rachel Choi             | rychoi      |
 | Ruzseth Anne Dela Cruz  | ruzseth     |
 | Richard Huettel         | richeyh     |
-| Timothy Lo              |-------------|
+| Timothy Lo              |             |
 | Kyung Yoo               | yks3456     |
 
 #INTRODUCTION
