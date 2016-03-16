@@ -1,6 +1,6 @@
 # Welcome to the IBDB wiki!
 
-## Brought to you by The BookSweepers!
+### Brought to you by The BookSweepers!
 
 Meet the team!
 
@@ -13,21 +13,21 @@ Meet the team!
 | Kyung Yoo               | yks3456     |
 
 #INTRODUCTION
-*What is the problem?
-*What are the use cases?
+* What is the problem?
+* What are the use cases?
 
 #DESIGN
-*RESTful API
+* RESTful API
 
 #TOOLS
-*front-end
-*back-end
-*embedding-media services
+* front-end
+* back-end
+* embedding-media services
 
 #HOSTING
-*How do you set up the Rackspace server?
+* How do you set up the Rackspace server?
 
 #OTHER
-*Proof-read your report. Get another group to read it. Read it aloud.
-*Create diagrams with captions.
-*Create sections and subsections effectively.
+* Proof-read your report. Get another group to read it. Read it aloud.
+* Create diagrams with captions.
+* Create sections and subsections effectively.
