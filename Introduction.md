@@ -1,2 +1,7 @@
-What is the problem?
-What are the use cases?
+#INTRODUCTION [250 words]
+
+##Problem & Purpose
+
+##Use Cases
+
+
