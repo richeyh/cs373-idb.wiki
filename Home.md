@@ -9,7 +9,7 @@ Meet the team!
 | Rachel Choi             | rychoi      |
 | Ruzseth Anne Dela Cruz  | ruzseth     |
 | Richard Huettel         | richeyh     |
-| Timothy Lo              |             |
+| Timothy Lo              | tkl355      |
 | Kyung Yoo               | yks3456     |
 
 #INTRODUCTION
