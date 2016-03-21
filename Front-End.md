@@ -1,13 +1,13 @@
 #FRONT-END [500 words]
 
 ##Design Choices
-*template 
+* template 
 
 ##Embedded Media
-*author Twitter pages
-*book fanbases
+* author Twitter pages
+* book fanbases
 
 ##Images
-*stock photos
-*books covers
-*author profile photos
+* stock photos
+* books covers
+* author profile photos
