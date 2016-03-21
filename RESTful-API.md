@@ -1,1 +1,2 @@
-RESTful API info.
+#RESTful API [100 words]
+* format of our own API
