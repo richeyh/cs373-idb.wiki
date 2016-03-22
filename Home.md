@@ -12,8 +12,8 @@
 
 ####Tools:
 * API
-    ** Apiary
-    ** NYTimes Best Sellers API
+    * Apiary
+    * NYTimes Best Sellers API
 * Collaboration
 * Database
 * Front-end
