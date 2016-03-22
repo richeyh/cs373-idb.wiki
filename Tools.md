@@ -1,6 +1,6 @@
 * **API**
     * [Apiary](https://apiary.io/) - Apiary provide a quick platform to write an API
-    * [NYTimes Best Sellers API](http://developer.nytimes.com/docs/read/best_sellers_api) - 
+    * [NYTimes Best Sellers API](http://developer.nytimes.com/docs/read/best_sellers_api) - This API provides data from all New York Times best-sellers lists though a RESTful API style. This API is a free resource, but requires users to sign up for an API key and limits usage to 5000 requests per day. 
 * **Collaboration**
     * [Slack](https://slack.com/) - An instant messaging and collaboration tool, Slack provides a perfect for a development team. It can be integrated with other tools such as Travis CI, Trello, Google Calendar, Google Hangouts and Github for instant updates on the status of the project.
     * [Github](https://github.com/) - Collaboration is possible through the use of Github. This tools provides issue tracking and a history of code changes with the ability to restore the code source to a previous version. 
