@@ -7,7 +7,7 @@
 ##Carina by Docker
 * post tutorial link
 * connection to Rackspace
-* what is it?
+* Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows you to quickly host and run Docker containers on their hardware. 
 
 ##gunicorn
 * https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04
