@@ -6,6 +6,7 @@
     * [Github](https://github.com/)
     * [Trello](https://trello.com/)
 * **Database**
+    * [MYSQL](https://www.mysql.com/)
 * **Front-end**
     * [Bootstrap](http://getbootstrap.com/)
     * [Flask](http://flask.pocoo.org/)
