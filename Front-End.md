@@ -1,8 +1,8 @@
-#FRONT-END [500 words]
-
-##Design Choices
 ![Booster - a FreeHTML5.co template](http://freehtml5.co/wp-content/uploads/2015/10/booster_featured_img.png) 
-We used 
+
+##Design Choice
+
+
 
 ##Embedded Media
 * author Twitter pages
