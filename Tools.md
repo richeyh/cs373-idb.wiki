@@ -1,7 +1,7 @@
-###* API
+###API
     * [Apiary](https://apiary.io/) - 
     * [NYTimes Best Sellers API](http://developer.nytimes.com/docs/read/best_sellers_api)
-###* Collaboration
+###Collaboration
     * [Slack](https://slack.com/)
     * [Github](https://github.com/)
     * [Trello](https://trello.com/)
