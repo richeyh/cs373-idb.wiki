@@ -18,7 +18,6 @@
     * [Slack](https://slack.com/)
     * [Github](https://github.com/)
     * [Trello](https://trello.com/)
-* Database
 * Front-end
     * [Bootstrap](http://getbootstrap.com/)
     * [Flask](http://flask.pocoo.org/)
