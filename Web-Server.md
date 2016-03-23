@@ -18,6 +18,8 @@ The domain name we are using for our web application is http://ibdb.me. We were 
 * https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04
 * Nginx serves as a cache that redirects traffic from port 80 on the main web page to port 8000 where the gunicorn process takes over the request.
 
+##Flask
+
 
 ##Problems/Issues encountered
 * problem
