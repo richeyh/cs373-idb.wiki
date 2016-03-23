@@ -1,14 +1,13 @@
 ![Booster - a FreeHTML5.co template](http://freehtml5.co/wp-content/uploads/2015/10/booster_featured_img.png) 
 
 ##Design Choice
-
-
+The internet has come a long way in the way it presents web pages. From plain text pages to high-resolution photographs and animations, the success of each website relies on its user experience. And the user experience in turn relies on good, clean design. FreeHTML5.co offers simple templates that allowed us to hit the ground running in terms of getting our splash page and other pages up and running with minimal fuss. We chose Booster specifically for it clean navigation bar, color palette, and organization. 
 
 ##Embedded Media
-* author Twitter pages
-* book fanbases
+Our choice of embedded media comes in the form of author pictures, book covers, Amazon links to lead the user to buy the book from Amazon. The addition of the pictures of the authors helps to bring the author to life, make them more than just a name on a page, but a real person. The book covers also serves the same function. Many people have fond memories of trips to their local library with their families or at school. I remember as a kid, going down the aisles and picking out books based on not only their descriptions, but based on the cover art. People do judge books by their covers. To enhance the user experience on our pages, it would be a disservice to deprive the users of the ability to view the cover of the books.
+
+Another source of media, the Amazon links, are present on book and author pages to make purchasing the books, as a physical copy or an e-book, all the more convenient for the users. We assume that users use our database to learn more about the best-sellers other people have bought and we anticipate their interest in reading the books for themselves.
 
 ##Images
-* stock photos
-* books covers
-* author profile photos
+In addition to the embedded media we utilize stock photos throughout, particularly on our splash page. The splash page contains the first images our users see when they visit our site, so we chose images that were not only of high-quality, but relevant and eye catching. Throughout the course of this project, we discovered many sources of amazing stock photos available for use at no cost. 
+* [Death to the Stock Photo](http://deathtothestockphoto.com/) 
