@@ -1,4 +1,4 @@
-#UNIT TESTS [250 words]
+#UNIT TESTS
 
 ##Unit Testing
 Our unit tests are done with the Python's unittest framework and Coverage3. The unit tests in tests.py test the correctness of our models.  
@@ -29,6 +29,3 @@ def test_model_author_3(self):
     self.assertEqual(testauthor[0].books[0].title='THE GIRL ON THE TRAIN')
 ```
 Similar tests were written for the Book model. These unit tests make sure that queries will give us the correct results with expected values. Coverage3 will show us how much of the code is actually executed and tested.  
-
-##Functional testing
-
