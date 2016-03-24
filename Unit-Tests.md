@@ -1,5 +1,3 @@
-#UNIT TESTS
-
 ##Unit Testing
 Our unit tests are done with the Python's unittest framework and Coverage3. The unit tests in tests.py test the correctness of our models.  
 We used three different types of tests to test each of the models we created.  
