@@ -8,7 +8,7 @@ The internet has come a long way in the way it presents web pages. From plain te
 
 The Booster template itself relies on the Bootstrap design framework created by Twitter. [Bootstrap](http://getbootstrap.com/) allows this template to display well on mobile platforms such as tablets and cellphones. The navigation bar appears different on desktop than it does on mobile, for example. Bootstrap has the capability of restructuring the web page based on the detected screen resolution.  
 
-![screenshot_1](https://github.com/richeyh/cs373-idb/blob/dev/app/static/images/Screenshot_2016-03-23-15-10-12.png=250x)
+![screenshot_1](https://github.com/richeyh/cs373-idb/blob/dev/app/static/images/Screenshot_2016-03-23-15-10-12.png=250x150)
 
 ##Embedded Media
 Our choice of embedded media comes in the form of author pictures, book covers, Amazon links to lead the user to buy the book from Amazon. The addition of the pictures of the authors helps to bring the author to life, make them more than just a name on a page, but a real person. The book covers also serves the same function. Many people have fond memories of trips to their local library with their families or at school. Many people have go down the aisles of a library and pick out books based on not only their descriptions, but also on their cover art. People do judge books by their covers. To enhance the user experience on our pages, we provide for the user the ability to view the cover of the books.
