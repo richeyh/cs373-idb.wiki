@@ -5,7 +5,6 @@
 3. [Tools](https://github.com/richeyh/cs373-idb/wiki/Tools)
 4. [Design](https://github.com/richeyh/cs373-idb/wiki/Design)
     * [Data Scraping](https://github.com/richeyh/cs373-idb/wiki/Design#data-scraping)
-    * [NYTimes Best Sellers List API](https://github.com/richeyh/cs373-idb/wiki/Data-Scraping#the-new-york-times-books-api-best-sellers)
     * [RESTful API](https://github.com/richeyh/cs373-idb/wiki/RESTful-API)
 6. [Data Models](https://github.com/richeyh/cs373-idb/wiki/Data-Models)
 7. [Front-End](https://github.com/richeyh/cs373-idb/wiki/Front-End)
