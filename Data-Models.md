@@ -1,6 +1,6 @@
 #DATA MODELS [500 words]
 There are two major entities in our data model: Author and Book. The data model is subject to change as the project progresses.
-###UML Diagram
+##UML Diagram
 ![UML Model](http://yuml.me/diagram/scruffy/class/%2F%2F Cool Class Diagram, [Book]*<->1[Author])
 
 As shown in the UML model, there following relationship can be easily explained:
@@ -36,4 +36,5 @@ As shown in the UML model, there following relationship can be easily explained:
 * **publisher(string):** The publisher who published the book.
 * **author(Author):** The list of authors that has contributed to writing the book.
 
-* SQL Alchemy
+###SQLAlchemy
+SQLAlchemy is a Python SQL Toolkit and Object Relational Mapper that gives application developers the ability to manage databases without the use of SQL. It gives full control and flexibility of SQL while working in Python. This way, developers can focus on using Python instead of using both Python and SQL. It also allows you to construct Python objects that map to any relational database table.
