@@ -56,8 +56,6 @@ Gunicorn is a service that hosts WSGI applications. Natively flask is built as a
 ###nginx
 Nginx serves as a cache that redirects traffic from port 80 on the main web page to port 8000 where the gunicorn process takes over the request. Here is a [tutorial](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04) that explains how to use gunicorn and nginx with flask.
 
-###Flask
-
 ###Domain
 The domain name we are using for our web application is http://ibdb.me. We were able to register this domain name for free on [Namecheap](https://www.namecheap.com/).
 
