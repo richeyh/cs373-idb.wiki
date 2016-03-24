@@ -49,13 +49,6 @@ We used Docker Swarm cluster on Carina as our production deployment environment.
 1. Login to Docker Hub by running the command `docker login`. Once logged in, run `export DOCKER_HUB_USERNAME=<docker-hub-username>`. Replace `<docker-hub-username>` with your username.
 2. `cd` into the web application directory.
 
-
-###gunicorn
-Gunicorn is a service that hosts WSGI applications. Natively flask is built as a WSGI application and can be run as one. This service creates a worker pull that waits for connections on a specific port and then serves back content from the app. 
-
-###nginx
-Nginx serves as a cache that redirects traffic from port 80 on the main web page to port 8000 where the gunicorn process takes over the request. Here is a [tutorial](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04) that explains how to use gunicorn and nginx with flask.
-
 ###Domain
 The domain name we are using for our web application is http://ibdb.me. We were able to register this domain name for free on [Namecheap](https://www.namecheap.com/).
 
