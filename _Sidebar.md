@@ -15,4 +15,3 @@
     * [Common Issues](https://github.com/richeyh/cs373-idb/wiki/Web-Server#problemsissues-encountered)
 9. [Testing](https://github.com/richeyh/cs373-idb/wiki/Unit-Tests)
     * [Unit Tests](https://github.com/richeyh/cs373-idb/wiki/Unit-Tests#unit-testing)
-    * [Functional Testing](https://github.com/richeyh/cs373-idb/wiki/Unit-Tests#functional-testing)
