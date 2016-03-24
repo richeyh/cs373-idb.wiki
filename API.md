@@ -1,4 +1,4 @@
-``###What is an API?
+###What is an API?
 API stands for Application Programming Interface. It is a set of rules and mechanisms that serves as a way of allowing users to access data from another service and integrate it to his or her own application. The API is an indispensable tool for developers and engineers to increase the functionality of their applications without having to reinvent the wheel. There are different API styles, and in our case, web service APIs which use the internet to allow access to its data. The most common types of web service APIs are SOAP, XML-RPC, JSON-RPC, and REST. We use the RESTful API for this project. 
 
 REST stands for Representational State Transfer. REST is different from other types of web service because of its architecture. It utilizes a simple interface, identifies resources within the request, and is able to manipulate its resources via the interface. The most commonly-used data format this type of API uses is JSON or XML.
