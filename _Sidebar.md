@@ -4,7 +4,7 @@
     * [Use Cases](https://github.com/richeyh/cs373-idb/wiki/Introduction#use-cases)
 3. [Tools](https://github.com/richeyh/cs373-idb/wiki/Tools)
 4. [API Data](https://github.com/richeyh/cs373-idb/wiki/API)
-    * [RESTFul API]
+    * [RESTFul API](https://github.com/richeyh/cs373-idb/wiki/API#what-is-an-api)
     * [NYTimes Best Sellers List API](https://github.com/richeyh/cs373-idb/wiki/API#the-new-york-times-books-api-best-sellers)
     * [IBDB.ME API](https://github.com/richeyh/cs373-idb/wiki/RESTful-API#ibdbme-api)
 6. [Data Models](https://github.com/richeyh/cs373-idb/wiki/Data-Models)
