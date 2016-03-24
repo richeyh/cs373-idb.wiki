@@ -3,7 +3,7 @@
     * [Problems & Purpose](https://github.com/richeyh/cs373-idb/wiki/Introduction#problem--purpose)
     * [Use Cases](https://github.com/richeyh/cs373-idb/wiki/Introduction#use-cases)
 3. [Tools](https://github.com/richeyh/cs373-idb/wiki/Tools)
-4. [API Data](https://github.com/richeyh/cs373-idb/wiki/Data-Scraping)
+4. [Design](https://github.com/richeyh/cs373-idb/wiki/Data-Scraping)
     * [Data Scraping](https://github.com/richeyh/cs373-idb/wiki/Data-Scraping#what-is-an-api)
     * [NYTimes Best Sellers List API](https://github.com/richeyh/cs373-idb/wiki/Data-Scraping#the-new-york-times-books-api-best-sellers)
     * [RESTful API](https://github.com/richeyh/cs373-idb/wiki/RESTful-API)
