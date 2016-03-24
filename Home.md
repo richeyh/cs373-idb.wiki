@@ -29,8 +29,3 @@
     * [Carina](http://getcarina.com/)
 * Testing
     * [Coverage](https://coverage.readthedocs.org/en/coverage-4.0.2/)
-* Media
-    * [Facebook](https://www.facebook.com/nytbooks/)
-    * [Twitter](https://twitter.com/nytimesbooks?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor)
-    * [Instagram](https://www.instagram.com/explore/tags/nytimesbooks/)
-    * [Youtube](https://www.youtube.com/user/TheNewYorkTimes)
