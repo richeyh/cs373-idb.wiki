@@ -11,6 +11,8 @@
 7. [Front-End](https://github.com/richeyh/cs373-idb/wiki/Front-End)
     * [Bootstrap](https://github.com/richeyh/cs373-idb/wiki/Front-End#design)
     * [Images](https://github.com/richeyh/cs373-idb/wiki/Front-End#images)
+8. [Back-end](https://github.com/richeyh/cs373-idb/wiki/Back-End)
+    * [Flask](https://github.com/richeyh/cs373-idb/wiki/Back-End#flask)
 8. [Hosting](https://github.com/richeyh/cs373-idb/wiki/Hosting)
     * [Docker](https://github.com/richeyh/cs373-idb/wiki/Hosting#docker)
     * [Carina](https://github.com/richeyh/cs373-idb/wiki/Hosting#carina-by-rackspace)
