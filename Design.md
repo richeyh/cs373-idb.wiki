@@ -1,12 +1,25 @@
-##What is an API?
+#What is an API?
 API stands for Application Programming Interface. It is a set of rules and mechanisms that serves as a way of allowing users to access data from another service and integrate it to his or her own application. The API is an indispensable tool for developers and engineers to increase the functionality of their applications without having to reinvent the wheel. There are different API styles, and in our case, web service APIs which use the internet to allow access to its data. The most common types of web service APIs are SOAP, XML-RPC, JSON-RPC, and REST. We use the RESTful API for this project. 
 
 REST stands for Representational State Transfer. REST is different from other types of web service because of its architecture. It utilizes a simple interface, identifies resources within the request, and is able to manipulate its resources via the interface. The most commonly-used data format this type of API uses is JSON or XML.
 
-##Data Scraping
+#Data Scraping
 The [NYTimes Books API](http://developer.nytimes.com/docs/books_api/Books_API_Best_Sellers) takes advantage of the RESTful style. Access to the API is free to the public with the condition that the user register for an API key. Usage is also limited to 5,000 requests per day. There are 5 types available from this API: get a best-seller list, search best-seller lists, get the history of a best seller, get an overview of all of the best-seller lists for a given week and get the names of Times best-seller lists. 
 
 Below is an example URI request for a best-selling list:
 `http://api.nytimes.com/svc/books/{version}/lists/[date/]{list-name}[.response_format]?[optional-param1=value1]&[...]&api-key={your-API-key}`
 
 To supplement the data collected from this API, we also use [ISBNdb](http://isbndb.com/api/v2/docs/books) and [Goodreads](http://www.goodreads.com/api), both RESTful style APIs.
+
+#RESTful API
+Our API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the [Apiary page](http://docs.bookapi5.apiary.io/#).
+
+## Books
+* To request for the list of all books: ```http://ibdb.me/books``` This will return the list of all books in JSON format.
+
+* To request for a single book by its id: ```http://ibdb.me/books/{book_id}``` This will return information about the book with the specified id in JSON format.
+
+## Authors
+* To request for the list of all authors: ```http://ibdb.me/authors``` This will return the list of all authors in JSON format.
+
+* To request for a single author by its id: ```http://ibdb.me/authors/{author_id}``` This will return information about the author with the specified id in JSON format.
