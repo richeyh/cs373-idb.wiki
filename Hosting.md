@@ -52,19 +52,19 @@ We used Docker Swarm cluster on Carina as our production deployment environment.
 
         $ docker build -t ${DOCKER_HUB_USERNAME}/cs373idb_app app
         $ docker push ${DOCKER_HUB_USERNAME}/cs373idb_app
+        $ docker build -t ${DOCKER_HUB_USERNAME}/cs373idb_lb lb
+        $ docker push ${DOCKER_HUB_USERNAME}/cs373idb_lb
 
 ####Run the application
 To run the application, use the `docker-compose up` command.
 
-        $ docker push ${DOCKER_HUB_USERNAME}/cs373idb_app
+        $ docker-compose --file docker-compose-prod.yml up -d
+
+To view the application, run the following command and copy and paste the IP address into your web browser.
+
+        $ docker port cs373idb_lb 80
 
 For a more complete tutorial, check out [Develop a Python web application](https://getcarina.com/docs/tutorials/develop-a-python-web-application/)
 
 ###Domain
-We got our domain name (ibdb.me) for free from [Namecheap](https://nc.me/) through their educational program.
-
-
-###Problems/Issues encountered
-* problem
-* screenshot
-* solution
+We got our domain name (ibdb.me) for free from [Namecheap](https://nc.me/) through their educational program and manage our domain name at [Namecheap.com](https://www.namecheap.com/)
