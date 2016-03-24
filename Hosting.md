@@ -67,4 +67,4 @@ To view the application, run the following command and copy and paste the IP add
 For a more complete tutorial, check out [Develop a Python web application](https://getcarina.com/docs/tutorials/develop-a-python-web-application/)
 
 ###Domain
-We got our domain name (ibdb.me) for free from [Namecheap](https://nc.me/) through their educational program and manage our domain name at [Namecheap.com](https://www.namecheap.com/)
+We got our domain name, [ibdb.me](http://ibdb.me), for free from [Namecheap](https://nc.me/) through their educational program and manage our domain name at [Namecheap.com](https://www.namecheap.com/)
