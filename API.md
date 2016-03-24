@@ -10,7 +10,3 @@ Below is an example URI request for a best-selling list:
 `http://api.nytimes.com/svc/books/{version}/lists/[date/]{list-name}[.response_format]?[optional-param1=value1]&[...]&api-key={your-API-key}`
 
 To supplement the data collected from this API, we also use [ISBNdb](http://isbndb.com/api/v2/docs/books) and [Goodreads](http://www.goodreads.com/api), both RESTful style APIs.
-
-###IBDB.ME API
-[details about our API]
-[What is Apiary and how was it used to make our API]
