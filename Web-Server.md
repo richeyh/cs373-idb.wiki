@@ -19,7 +19,7 @@ Then create a [Docker Hub](https://hub.docker.com/) account to build and ship Do
 ##Carina by Rackspace
 Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows you to quickly host and run Docker containers on their hardware. To host a web application on Carina, create an account at [Carina](https://getcarina.com/).
 
-###Create and Connect Cluster
+###Create and Connect to the Cluster
 1. Login to the [Carina Control Panel](https://app.getcarina.com).
 2. Then, on the Clusters page, click **Add Cluster** to create a Docker Swarm Cluster.
 3. To connect to the cluster, click on the **Get Access** button associated with the cluster and click **Download File**. The downloaded .zip file contains the cluster credentials. Unzip the file.
