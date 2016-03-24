@@ -16,6 +16,5 @@
     * [Docker](https://github.com/richeyh/cs373-idb/wiki/Hosting#docker)
     * [Carina](https://github.com/richeyh/cs373-idb/wiki/Hosting#carina-by-rackspace)
     * [Domain](https://github.com/richeyh/cs373-idb/wiki/Hosting#domain)
-    * [Common Issues](https://github.com/richeyh/cs373-idb/wiki/Hosting#problemsissues-encountered)
 9. [Testing](https://github.com/richeyh/cs373-idb/wiki/Unit-Tests)
     * [Unit Tests](https://github.com/richeyh/cs373-idb/wiki/Unit-Tests#unit-testing)
