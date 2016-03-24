@@ -1,4 +1,3 @@
-#DATA MODELS [500 words]
 There are two major entities in our data model: Author and Book. The data model is subject to change as the project progresses.
 ##UML Diagram
 ![UML Model](http://yuml.me/diagram/scruffy/class/%2F%2F Cool Class Diagram, [Book]*<->1[Author])
