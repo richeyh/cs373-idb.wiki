@@ -1,4 +1,5 @@
-<p style="text-align:center;"><img src="http://freehtml5.co/wp-content/uploads/2015/10/booster_featured_img.png" width="500"/></p>
+<div style="text-align:center;"><img src="http://freehtml5.co/wp-content/uploads/2015/10/booster_featured_img.png" width="500"/></div>
+
 ##Design
 The internet has come a long way in the way it presents web pages. From plain text pages to high-resolution photographs and animations, the success of each website relies on its user experience. And the user experience in turn relies on good, clean design. FreeHTML5.co offers simple templates that allowed us to hit the ground running in terms of getting our splash page up and running with minimal fuss. We chose Booster specifically for it clean navigation bar, color palette, and organization. 
 
