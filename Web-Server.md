@@ -17,7 +17,7 @@ The Toolbox includes:
 Then create a [Docker Hub](https://hub.docker.com/) account to build and ship Docker images.
 
 ##Carina by Rackspace
-To host a web application on Carina, create an account at [Carina](https://getcarina.com/).
+Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows you to quickly host and run Docker containers on their hardware. To host a web application on Carina, create an account at [Carina](https://getcarina.com/).
 
 ###Create and Connect Cluster
 1. Login to the [Carina Control Panel](https://app.getcarina.com).
@@ -36,22 +36,16 @@ To host a web application on Carina, create an account at [Carina](https://getca
 5. Running the command `docker info` will display the cluster information.
 6. To reconnect to the cluster, run the command `source docker.env` in the cluster directory.
 
-* post tutorial link
-* connection to Rackspace
-* Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows you to quickly host and run Docker containers on their hardware. 
+###gunicorn
+Gunicorn is a service that hosts WSGI applications. Natively flask is built as a WSGI application and can be run as one. This service creates a worker pull that waits for connections on a specific port and then serves back content from the app. 
 
-##gunicorn
-* https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04
-* Gunicorn is a service that hosts WSGI applications. Natively flask is built as a WSGI application and can be run as one. This service creates a worker pull that waits for connections on a specific port and then serves back content from the app. 
+###nginx
+Nginx serves as a cache that redirects traffic from port 80 on the main web page to port 8000 where the gunicorn process takes over the request. Here is a [tutorial](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04) that explains how to use gunicorn and nginx with flask.
 
-##nginx
-* https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04
-* Nginx serves as a cache that redirects traffic from port 80 on the main web page to port 8000 where the gunicorn process takes over the request.
+###Flask
 
-##Flask
-
-##Domain
-The domain name we are using for our web application is http://ibdb.me. We were able to register this domain name for free on Namecheap.
+###Domain
+The domain name we are using for our web application is http://ibdb.me. We were able to register this domain name for free on [Namecheap](https://www.namecheap.com/).
 
 ###Problems/Issues encountered
 * problem
