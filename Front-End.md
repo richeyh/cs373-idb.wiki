@@ -17,4 +17,6 @@ Another source of media, the Amazon links, are present on book and author pages 
 
 ##Images
 In addition to the embedded media we utilize stock photos throughout, particularly on our splash page. The splash page contains the first images our users see when they visit our site, so we chose images that were not only of high-quality, but relevant and eye catching. Throughout the course of this project, we discovered many sources of amazing stock photos available for use at no cost. 
-* [Death to the Stock Photo](http://deathtothestockphoto.com/) 
+* [Stock Up](http://www.sitebuilderreport.com/stock-up)
+* [Pexels](https://www.pexels.com/)
+* [Gratisography](http://gratisography.com/)
