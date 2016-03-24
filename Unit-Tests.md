@@ -1,4 +1,3 @@
-##Unit Testing
 Our unit tests were done with the Python's unittest framework and Coverage3. The unit tests in tests.py test the correctness of our models. We used three different types of tests to test each of the models we created.  
 
 The first method was to query by id and check to see if the result of the query had id equal to the id requested.  
