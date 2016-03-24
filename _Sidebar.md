@@ -5,7 +5,7 @@
 3. [Tools](https://github.com/richeyh/cs373-idb/wiki/Tools)
 4. [API Data](https://github.com/richeyh/cs373-idb/wiki/API)
     * [RESTFul API]
-    * [NYTimes Best Sellers List API]
+    * [NYTimes Best Sellers List API](https://github.com/richeyh/cs373-idb/wiki/API#the-new-york-times-books-api-best-sellers)
     * [IBDB.ME API](https://github.com/richeyh/cs373-idb/wiki/RESTful-API#ibdbme-api)
 6. [Data Models](https://github.com/richeyh/cs373-idb/wiki/Data-Models)
 7. [Front-End](https://github.com/richeyh/cs373-idb/wiki/Front-End)
