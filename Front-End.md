@@ -1,9 +1,11 @@
-<img src="http://freehtml5.co/wp-content/uploads/2015/10/booster_featured_img.png" width="200" align="middle" />
+<img src="http://freehtml5.co/wp-content/uploads/2015/10/booster_featured_img.png" width="500" align="middle" />
 ##Design
 The internet has come a long way in the way it presents web pages. From plain text pages to high-resolution photographs and animations, the success of each website relies on its user experience. And the user experience in turn relies on good, clean design. FreeHTML5.co offers simple templates that allowed us to hit the ground running in terms of getting our splash page up and running with minimal fuss. We chose Booster specifically for it clean navigation bar, color palette, and organization. 
 
 ###Bootstrap
+
 <img src="http://thesiteslinger.com/wp-content/uploads/2013/08/Twitter-Bootstrap-Logo.jpg" width="200" align="middle" />
+
 The Booster template itself relies on the Bootstrap design framework created by Twitter. [Bootstrap](http://getbootstrap.com/) allows this template to display well on mobile platforms such as tablets and cellphones. The navigation bar appears different on desktop than it does on mobile, for example. Bootstrap has the capability of restructuring the web page based on the detected screen resolution.  
 
 <img src="https://github.com/richeyh/cs373-idb/blob/dev/app/static/images/Screenshot_2016-03-23-15-10-12.png" width="200" />
