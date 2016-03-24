@@ -23,9 +23,9 @@ Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows yo
 1. Login to the [Carina Control Panel](https://app.getcarina.com).
 2. Then, on the Clusters page, click **Add Cluster** to create a Docker Swarm Cluster.
 3. To connect to the cluster, click on the **Get Access** button associated with the cluster and click **Download File**. The downloaded .zip file contains the cluster credentials. Unzip the file.
-4. To configure the client, run the following commands. Replace `Downloads/mycluster` with your cluster.
+4. To configure the client, run the following commands. Replace `<cluster-path>` with the path to your cluster.
 
-        $ cd Downloads/mycluster
+        $ cd <cluster-path>
         $ mkdir -p $HOME/bin
         $ mv docker-1.10.1 $HOME/bin/docker
         $ chmod u+x $HOME/bin/docker
@@ -39,7 +39,16 @@ Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows yo
 For a more complete tutorial, check out [Getting Started on Carina](https://getcarina.com/docs/getting-started/getting-started-on-carina/) by [Everett Toews](https://github.com/everett-toews). He goes through how to run a sample application.
 
 ###Deployment on Carina
-[Create and Connect to the Cluster](https://github.com/richeyh/cs373-idb/wiki/Web-Server#create-and-connect-to-the-cluster)
+We used Docker Swarm cluster on Carina as our production deployment environment.
+
+####Initialize the environment
+1. Initialize the environment by running the command `source docker.env` in the application's cluster directory.
+2. Check the environment by running the command `env | grep DOCKER`.
+
+####Build the images
+1. Login to Docker Hub by running the command `docker login`. Once logged in, run `export DOCKER_HUB_USERNAME=<docker-hub-username>`. Replace `<docker-hub-username>` with your username.
+2. `cd` into the web application directory.
+
 
 ###gunicorn
 Gunicorn is a service that hosts WSGI applications. Natively flask is built as a WSGI application and can be run as one. This service creates a worker pull that waits for connections on a specific port and then serves back content from the app. 
