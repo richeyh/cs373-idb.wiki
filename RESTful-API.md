@@ -1,5 +1,5 @@
 ##IBDB.ME API
-Our API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the Apiary page.
+Our API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the [Apiary page](http://docs.bookapi5.apiary.io/#).
 
 ### Books
 * To request for the list of all books: ```http://ibdb.me/api/books``` This will return the list of all books in JSON format.
