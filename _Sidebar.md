@@ -9,6 +9,8 @@
     * [IBDB.ME API](https://github.com/richeyh/cs373-idb/wiki/IBDB.ME-API)
 6. [Data Models](https://github.com/richeyh/cs373-idb/wiki/Data-Models)
 7. [Front-End](https://github.com/richeyh/cs373-idb/wiki/Front-End)
+    * [Bootstrap](https://github.com/richeyh/cs373-idb/wiki/Front-End#bootstrap)
+    * [Images](https://github.com/richeyh/cs373-idb/wiki/Front-End#images)
 8. [Web Server](https://github.com/richeyh/cs373-idb/wiki/Web-Server)
     * [Docker](https://github.com/richeyh/cs373-idb/wiki/Web-Server#docker)
     * [Carina](https://github.com/richeyh/cs373-idb/wiki/Web-Server#carina-by-rackspace)
