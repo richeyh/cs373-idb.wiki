@@ -48,9 +48,21 @@ We used Docker Swarm cluster on Carina as our production deployment environment.
 ####Build the images
 1. Login to Docker Hub by running the command `docker login`. Once logged in, run `export DOCKER_HUB_USERNAME=<docker-hub-username>`. Replace `<docker-hub-username>` with your username.
 2. `cd` into the web application directory.
+3. To build and push image, run the following commands for each image. Replace `${DOCKER_HUB_USERNAME}` with your Docker Hub username.
+
+        $ docker build -t ${DOCKER_HUB_USERNAME}/cs373idb_app app
+        $ docker push ${DOCKER_HUB_USERNAME}/cs373idb_app
+
+####Run the application
+To run the application, use the `docker-compose up` command.
+
+        $ docker push ${DOCKER_HUB_USERNAME}/cs373idb_app
+
+For a more complete tutorial, check out [Develop a Python web application](https://getcarina.com/docs/tutorials/develop-a-python-web-application/)
 
 ###Domain
-The domain name we are using for our web application is http://ibdb.me. We were able to register this domain name for free on [Namecheap](https://www.namecheap.com/).
+We got our domain name (ibdb.me) for free from [Namecheap](https://nc.me/) through their educational program.
+
 
 ###Problems/Issues encountered
 * problem
