@@ -36,6 +36,11 @@ Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows yo
 5. Running the command `docker info` will display the cluster information.
 6. To reconnect to the cluster, run the command `source docker.env` in the cluster directory.
 
+For a more complete tutorial, check out [Getting Started on Carina](https://getcarina.com/docs/getting-started/getting-started-on-carina/) by [Everett Toews](https://github.com/everett-toews). He goes through how to run a sample application.
+
+###Deployment on Carina
+[Create and Connect to the Cluster](https://github.com/richeyh/cs373-idb/wiki/Web-Server#create-and-connect-to-the-cluster)
+
 ###gunicorn
 Gunicorn is a service that hosts WSGI applications. Natively flask is built as a WSGI application and can be run as one. This service creates a worker pull that waits for connections on a specific port and then serves back content from the app. 
 
