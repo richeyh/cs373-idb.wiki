@@ -27,7 +27,6 @@ As shown in the UML model, there following relationship can be easily explained:
 * `isbn(string)`: The International Standard Book Number of the book. This number is used to identify unique books such as the edition number and variation of the book.
 * `title(string)`: The title of the book.
 * `summary(text)`: The summary of the book. Most books have a summary on the back cover.
-* `link(string)`: A link to the book on Amazon.
 * `best_seller_date(date)`: The most recent week the book has been on the New York Times Bets Sellers List.
 * `best_seller_list(string)`: The specific list the book has been on.
 * `book_image(string)`: An image of the front cover of the book.
