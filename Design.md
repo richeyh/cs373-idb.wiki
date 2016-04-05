@@ -9,8 +9,6 @@ The [NYTimes Books API](http://developer.nytimes.com/docs/books_api/Books_API_Be
 Below is an example URI request for a best-selling list:
 `http://api.nytimes.com/svc/books/{version}/lists/[date/]{list-name}[.response_format]?[optional-param1=value1]&[...]&api-key={your-API-key}`
 
-To supplement the data collected from this API, we also use [ISBNdb](http://isbndb.com/api/v2/docs/books) and [Goodreads](http://www.goodreads.com/api), both RESTful style APIs.
-
 #RESTful API
 Our API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the [Apiary page](http://docs.bookapi5.apiary.io/#).
 
