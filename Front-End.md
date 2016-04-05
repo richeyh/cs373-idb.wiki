@@ -14,6 +14,8 @@ The Booster template itself relies on the Bootstrap design framework created by 
 ##Embedded Media
 Our choice of embedded media comes in the form of book covers and Facebook Page plug-in for authors' Facebook Pages. The addition of the Facebook Page plug-in of the authors helps to bring the author to life, make them more than just a name on a page, but a real person. Although there's the saying "Don't judge a book by its cover," we all do. Many people have fond memories of trips to their local library with their families or at school. Many people have go down the aisles of a library and pick out books based on not only their descriptions, but also on their cover art. To enhance the user experience on our pages, we provide for the user the ability to view the cover of the books.
 
+For the second iteration of our project 
+
 ##Images
 In addition to the embedded media we utilize stock photos throughout, particularly on our splash page. The splash page contains the first images our users see when they visit our site, so we chose images that were not only of high-quality, but relevant and eye catching. Throughout the course of this project, we discovered many sources of amazing stock photos available for use at no cost. 
 * [Stock Up](http://www.sitebuilderreport.com/stock-up)
