@@ -7,7 +7,7 @@ REST stands for Representational State Transfer. REST is different from other ty
 The [NYTimes Books API](http://developer.nytimes.com/docs/books_api/Books_API_Best_Sellers) takes advantage of the RESTful style. Access to the API is free to the public with the condition that the user register for an API key. Usage is also limited to 5,000 requests per day. There are 5 types available from this API: get a best-seller list, search best-seller lists, get the history of a best seller, get an overview of all of the best-seller lists for a given week and get the names of Times best-seller lists. 
 
 Below is an example URI request for a best-selling list:
-`http://api.nytimes.com/svc/books/{version}/lists/[date/]{list-name}[.response_format]?[optional-param1=value1]&[...]&api-key={your-API-key}`
+`http://api.nytimes.com/svc/books/v3/lists/[date/]{list-name}[.response_format]?[optional-param1=value1]&[...]&api-key={your-API-key}`
 
 #RESTful API
 Our API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the [Apiary page](http://docs.bookapi5.apiary.io/#).
