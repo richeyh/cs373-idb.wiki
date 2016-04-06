@@ -4,10 +4,14 @@ API stands for Application Programming Interface. It is a set of rules and mecha
 REST stands for Representational State Transfer. REST is different from other types of web service because of its architecture. It utilizes a simple interface, identifies resources within the request, and is able to manipulate its resources via the interface. The most commonly-used data format this type of API uses is JSON or XML.
 
 #Data Scraping
+## NYTimes Books API
 The [NYTimes Books API](http://developer.nytimes.com/docs/books_api/Books_API_Best_Sellers) takes advantage of the RESTful style. Access to the API is free to the public with the condition that the user register for an API key. Usage is also limited to 5,000 requests per day. There are 5 types available from this API: get a best-seller list, search best-seller lists, get the history of a best seller, get an overview of all of the best-seller lists for a given week and get the names of Times best-seller lists. 
 
 Below is an example URI request for a best-selling list:
 `http://api.nytimes.com/svc/books/v3/lists/[date/]{list-name}[.response_format]?[optional-param1=value1]&[...]&api-key={your-API-key}`
+
+## Amazon
+For each individual book and author's profile, we have included the book's cover art and description and the author's image and short biography, respectivelly. This was made possible by the NYTimes API which included the link for the Amazon page for each book. Initially we used the [Mechanize](https://pypi.python.org/pypi/mechanize/) and the [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/bs4/doc/) python packages to accomplish the task of grabbing the HTML from the linked Amazon page and then parsing through the ids and attributes until we found what was needed. However, we encountered problems due to Mechanize depending on python 2.7, not 3.4. We adapted the scraper to utilize [MechanicalSoup](https://mechanicalsoup.readthedocs.org/en/latest/), which not only worked with python 3.4, but also combined Mechanize and Beautiful Soup into one package.
 
 #RESTful API
 Our API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the [Apiary page](http://docs.bookapi5.apiary.io/#).
