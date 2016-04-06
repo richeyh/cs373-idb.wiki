@@ -13,7 +13,7 @@ Below is an example URI request for a best-selling list:
 ## Amazon
 <p align="center"><img src="http://keichi.de/wp-content/uploads/2013/02/amazon-logo.jpg" width="500"/></p>
 For each individual book and author's profile, we have included the book's cover art and description and the author's image and short biography, respectivelly. This was made possible by the NYTimes API which included the link for the Amazon page for each book. Initially we used the [Mechanize](https://pypi.python.org/pypi/mechanize/) and the [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/bs4/doc/) python packages to accomplish the task of grabbing the HTML from the linked Amazon page and then parsing through the ids and attributes until we found what was needed.
-<p align="center"><img src="http://python.memect.com/wp-content/uploads/2014/09/wI7PGlEqCdJPkbsaG8xZtH0YeObPfzHzn2rseb5dXDKNxtGlAwS1NeP79WUrUX18_5cc87f902a2d03a048de87cdb321f9fd01219641f170dc92b1d4777172067266.jpeg" width="500"/></p>
+<p align="center"><img src="http://python.memect.com/wp-content/uploads/2014/09/wI7PGlEqCdJPkbsaG8xZtH0YeObPfzHzn2rseb5dXDKNxtGlAwS1NeP79WUrUX18_5cc87f902a2d03a048de87cdb321f9fd01219641f170dc92b1d4777172067266.jpeg" width="300"/></p>
 However, we encountered problems due to Mechanize depending on python 2.7, not 3.4. We adapted the scraper to utilize [MechanicalSoup](https://mechanicalsoup.readthedocs.org/en/latest/), which not only worked with python 3.4, but also combined Mechanize and Beautiful Soup into one package.
 
 #RESTful API
