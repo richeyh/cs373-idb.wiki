@@ -26,4 +26,23 @@ In addition to the embedded media we utilize stock photos throughout, particular
 ##AngularJS
 <p align="center"><img src="https://angularjs.org/img/AngularJS-large.png" width="500" align="middle" /></p>
 
-[AngularJS](https://angularjs.org/) is " what HTML would have been, had it been designed for building web-apps". 
+[AngularJS](https://angularjs.org/) is " what HTML would have been, had it been designed for building web-apps". AngularJS adapts and extends traditional HTML to present dynamic content through data-binding that allows for the automatic synchronization of models and views. This way, AngularJS de-emphasizes explicit Document Object Model (DOM) manipulation. In this project, we have used AngularJS to present data through an Angular table that sorts and paginates. The data is dynamic and links to detail pages about each entry in the table. AngularJS utilizes **ng-directives** which defines an AngularJS application and binds application data to the HTML view. These directives are in the form of HTML attributes.  Below is an example code for what AngularJS looks like:
+```html
+<!DOCTYPE html>
+<html>
+<script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.4.8/angular.min.js"></script>
+<body>
+<div ng-app="">
+        <p>{{hello}}</p>
+ 	<p>Name: <input type="text" ng-model="name"></p>
+ 	<p ng-bind="name"></p>
+</div>
+</body>
+</html>
+```
+```javascript
+var app = angular.module('myApp', []);
+app.controller('appCtrl', function($scope){
+	$scope.hello = "Hello World!"
+});
+```
