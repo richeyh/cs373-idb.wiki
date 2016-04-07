@@ -44,4 +44,4 @@ app.controller('appCtrl', function($scope){
 	$scope.hello = "Hello World!"
 });
 ```
-In the code above, {{hello}} binds to $scope.hello and "Hello World!" will be displayed through HTML.
+In the code above, `{{hello}}` binds to `$scope.hello` and `"Hello World!"` will be displayed through HTML.
