@@ -32,6 +32,7 @@ As shown in the UML model, there following relationship can be easily explained:
 * `best_seller_date(date)`: The most recent week the book has been on the New York Times Bets Sellers List.
 * `best_seller_list(string)`: The specific list the book has been on.
 * `book_image(string)`: An image of the front cover of the book.
+* `amazon_link(string)`: Amazon product page for the book.
 * `author_id(integer)`: A foreign key ID to author that links the book and author of the book.
 * `publisher(string)`: The publisher who published the book.
 * `author(Author)`: The list of authors that has contributed to writing the book.
