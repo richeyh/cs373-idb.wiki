@@ -39,5 +39,6 @@ def test_author_to_dict_1(self):
         testauthor = Author(id=1, first_name='Anthony', last_name='Doerr')
         dictauthor = testauthor.to_dict()
         self.assertEqual(testauthor.first_name, dictauthor['first_name'])
+```
 
 Similar tests were written for the Book model. These unit tests make sure that queries will give us the correct results with expected values. Coverage3 shows us how much of the code is actually executed and tested.  
