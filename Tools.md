@@ -11,6 +11,7 @@
     * [Bootstrap](http://getbootstrap.com/) - Bootstrap is a basic html, css, and javascript framework that provides a basis for creating website and web applications. It is not the only one of its kind, but it is the most well-known and used with its column framework that allows projects to easily translate to mobile devices.
     * [Flask](http://flask.pocoo.org/) - Flask is a web framework with tools, libraries, and technologies to get a web application up and running. It can be used for a simple web page, a blog, a wiki, or even bigger web applications like calendars or commercial websites.
     * [FreeHTML5.co](http://freehtml5.co/) - FreeHTML5.com is a website providing free high-quality Bootstrap templates to get you started on your web application quickly without having to worry too much about design and fancy animations. Each template can easily be altered to suit your needs. 
+    * [AngularJS](https://angularjs.org/img/AngularJS-large.png)
 * **Data Modeling**
     * [yUML](http://yuml.me/) - yUML enables the user to create UML diagrams online to be used in blogs, wikis (such as this one), forums, bug-trackers, and emails. It also allows for editing at a later time without having to worry about losing your current model.
 * **Server/Hosting**
@@ -18,3 +19,5 @@
     * [Carina by Rackspace](http://getcarina.com/) - Carina is "an easy-to-use, instant-on, native container environment." It is built on the open-source Rackspace's Docker Swarm project with the advantage of using LXC containers instead of VM hosts. As of Spring 2016, Carina is in public beta and allows users to have a maximum of 3 clusters per account with a maximum of 3 segments per cluster. Each segment contains 20 GB of disk space, 4 GB of memory, and around 2 vCPUs. 
 * **Testing**
     * [Coverage](https://coverage.readthedocs.org/en/coverage-4.0.2/) - Coverage is a tool used in testing to make sure all code written has been tested for functionality. It is typically run on command line/terminal and give a result containing the percentage of code covered by the unit test provided and which lines need to be tested. 
+* **Other**
+   * [MechanicalSoup](https://mechanicalsoup.readthedocs.org/en/latest/) - This python3 package was used to access HTML pages from Amazon to grab images and descriptions as needed. It is very easy to use, requiring only a simple import.
