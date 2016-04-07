@@ -24,3 +24,6 @@ In addition to the embedded media we utilize stock photos throughout, particular
 * [Death to the Stock Photo](http://deathtothestockphoto.com/)
 
 ##AngularJS
+<p align="center"><img src="https://angularjs.org/img/AngularJS-large.png" width="500" align="middle" /></p>
+
+[AngularJS](https://angularjs.org/) is " what HTML would have been, had it been designed for building web-apps". 
