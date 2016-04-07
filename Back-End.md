@@ -8,3 +8,7 @@ Flask is micro web framework written in Python. It is also based on the Werkzeug
 * **Nginx** serves as a cache that redirects traffic from port 80 on the main web page to port 8000 where the gunicorn process takes over the request. 
 
 This [tutorial](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-14-04) that explains how to use gunicorn and nginx with flask.
+
+We in this case have also plugged in a few extra goodies of our own.
+* **Flask-admin** A utility for building in a feature complete admin page for model and file manipulation. It empowers the users to quickly have CRUD methods for models and also allows to easily build authentication out. 
+* **Flask-migrate** A migration tool written by Miguel Greenberg arguably one of the best tutorial writers in the flask world. But it allows user to update DB models without hosing all of your data. 
