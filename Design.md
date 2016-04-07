@@ -11,13 +11,20 @@ Below is an example URI request for a best-selling list:
 `http://api.nytimes.com/svc/books/v3/lists/[date/]{list-name}[.response_format]?[optional-param1=value1]&[...]&api-key={your-API-key}`
 
 ## Amazon
+
 <p align="center"><img src="http://keichi.de/wp-content/uploads/2013/02/amazon-logo.jpg" width="500"/></p>
+
 For each individual book and author's profile, we have included the book's cover art and description and the author's image and short biography, respectivelly. This was made possible by the NYTimes API which included the link for the Amazon page for each book. Initially we used the [Mechanize](https://pypi.python.org/pypi/mechanize/) and the [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/bs4/doc/) python packages to accomplish the task of grabbing the HTML from the linked Amazon page and then parsing through the ids and attributes until we found what was needed.
+
 <p align="center"><img src="http://python.memect.com/wp-content/uploads/2014/09/wI7PGlEqCdJPkbsaG8xZtH0YeObPfzHzn2rseb5dXDKNxtGlAwS1NeP79WUrUX18_5cc87f902a2d03a048de87cdb321f9fd01219641f170dc92b1d4777172067266.jpeg" width="300"/></p>
+
 However, we encountered problems due to Mechanize depending on python 2.7, not 3.4. We adapted the scraper to utilize [MechanicalSoup](https://mechanicalsoup.readthedocs.org/en/latest/), which not only worked with python 3.4, but also combined Mechanize and Beautiful Soup into one package.
 
+## Problems Encountered
+Besides the incompatibility of our original scraper with python 3.4, a few problems we encountered were timeouts while attempting to pull data from the New York Times Best-Sellers API and grab the images and text from the Amazon web pages simultaneously. The scraper was a lot slower than the API and the action of populating IBDB.ME's database exceeded the allotted time limit specified by the API. The way we worked around this problem was to first pull all the information we needed from the New York Times Best-Sellers API and then run the scraper after.
+
 #RESTful API
-Our API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the [Apiary page](http://docs.bookapi5.apiary.io/#).
+The IBDB.ME API has two data models: Book and Author. The user can request the entire list of each model or just a single entry with its id. The documentation can be found on the [Apiary page](http://docs.bookapi5.apiary.io/#).
 
 ## Books
 * To request for the list of all books: ```http://ibdb.me/api/books``` This will return the list of all books in JSON format.
@@ -28,3 +35,5 @@ Our API has two data models: Book and Author. The user can request the entire li
 * To request for the list of all authors: ```http://ibdb.me/api/authors``` This will return the list of all authors in JSON format.
 
 * To request for a single author by its id: ```http://ibdb.me/api/authors/{author_id}``` This will return information about the author with the specified id in JSON format.
+
+For more information about the JSON format or to gain a better understanding of its syntax, visit [JSON.org](http://json.org/)
