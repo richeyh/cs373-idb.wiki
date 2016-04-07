@@ -11,7 +11,7 @@
     * [Bootstrap](http://getbootstrap.com/) - Bootstrap is a basic html, css, and javascript framework that provides a basis for creating website and web applications. It is not the only one of its kind, but it is the most well-known and used with its column framework that allows projects to easily translate to mobile devices.
     * [Flask](http://flask.pocoo.org/) - Flask is a web framework with tools, libraries, and technologies to get a web application up and running. It can be used for a simple web page, a blog, a wiki, or even bigger web applications like calendars or commercial websites.
     * [FreeHTML5.co](http://freehtml5.co/) - FreeHTML5.com is a website providing free high-quality Bootstrap templates to get you started on your web application quickly without having to worry too much about design and fancy animations. Each template can easily be altered to suit your needs. 
-    * [AngularJS](https://angularjs.org/img/AngularJS-large.png)
+    * [AngularJS](https://angularjs.org/img/AngularJS-large.png) - AngularJS lets you extend HTML vocabulary for your application. The resulting environment is extraordinarily expressive, readable, and quick to develop.
 * **Data Modeling**
     * [yUML](http://yuml.me/) - yUML enables the user to create UML diagrams online to be used in blogs, wikis (such as this one), forums, bug-trackers, and emails. It also allows for editing at a later time without having to worry about losing your current model.
 * **Server/Hosting**
