@@ -9,6 +9,7 @@
 5. [Data Models](https://github.com/richeyh/cs373-idb/wiki/Data-Models)
 6. [Front-End](https://github.com/richeyh/cs373-idb/wiki/Front-End)
     * [Bootstrap](https://github.com/richeyh/cs373-idb/wiki/Front-End#design)
+    * [Embedded Media](https://github.com/richeyh/cs373-idb/wiki/Front-End#embedded-media)
     * [Images](https://github.com/richeyh/cs373-idb/wiki/Front-End#images)
     * [AngularJS](https://github.com/richeyh/cs373-idb/wiki/Front-End#angularjs)
 7. [Back-End](https://github.com/richeyh/cs373-idb/wiki/Back-End)
