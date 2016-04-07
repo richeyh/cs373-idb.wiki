@@ -22,6 +22,7 @@
     * [Bootstrap](http://getbootstrap.com/)
     * [Flask](http://flask.pocoo.org/)
     * [FreeHTML5.co](http://freehtml5.co/)
+    * [AngularJS](https://angularjs.org)
 * Data Modeling
     * [yUML](http://yuml.me/)
 * Server/Hosting
@@ -29,3 +30,5 @@
     * [Carina](http://getcarina.com/)
 * Testing
     * [Coverage](https://coverage.readthedocs.org/en/coverage-4.0.2/)
+* Other
+    * [MechanicalSoup](https://mechanicalsoup.readthedocs.org/)
