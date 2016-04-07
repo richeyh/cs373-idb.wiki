@@ -34,8 +34,6 @@ In addition to the embedded media we utilize stock photos throughout, particular
 <body>
 <div ng-app="">
         <p>{{hello}}</p>
- 	<p>Name: <input type="text" ng-model="name"></p>
- 	<p ng-bind="name"></p>
 </div>
 </body>
 </html>
@@ -46,3 +44,4 @@ app.controller('appCtrl', function($scope){
 	$scope.hello = "Hello World!"
 });
 ```
+In the code above, {{hello}} binds to $scope.hello and "Hello World!" will be displayed through HTML.
