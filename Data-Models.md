@@ -4,7 +4,7 @@ There are two major entities in our data model: Author and Book. The data model 
 
 As shown in the UML model, there following relationship can be easily explained:
 
-**Author-Book (1-M):** Multiple books can be written by a single author, but a single book can only have a single author. Secondary authors are classified as contributors and are not added to the data model as of right now.
+**Author-Book (1-M):** Multiple books can be written by a single author, and a book is written by one main author. Secondary authors are classified as contributors and are not added to the data model as of right now.
 
 ##Author Data Model
 
