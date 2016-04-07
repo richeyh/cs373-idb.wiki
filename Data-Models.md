@@ -14,8 +14,10 @@ As shown in the UML model, there following relationship can be easily explained:
 * `id(integer)`: The ID of the author, used to identify in the database.
 * `first_name(string)`: The first name of the author.
 * `last_name(string)`: The last name of the author.
+* `bio(string)`: The bio of the author.
 * `book_count(integer)`: The number of books the author has had on the New York Times Best Sellers List.
 * `best_seller_date(date)`: The most recent week the author has been on the New York Times Best Sellers List.
+* `link(string)`: The link to the author's image.
 * `Books(Book)`: The list of books the author has had on the New York Times Best Sellers List.
 
 ##Book Data Model
@@ -33,6 +35,7 @@ As shown in the UML model, there following relationship can be easily explained:
 * `author_id(integer)`: A foreign key ID to author that links the book and author of the book.
 * `publisher(string)`: The publisher who published the book.
 * `author(Author)`: The list of authors that has contributed to writing the book.
+* `description(string)`: The description of the book from Amazon.
 
 ###SQLAlchemy
 SQLAlchemy is a Python SQL Toolkit and Object Relational Mapper that gives application developers the ability to manage databases without the use of SQL. It gives full control and flexibility of SQL while working in Python. This way, developers can focus on using Python instead of using both Python and SQL. It also allows you to construct Python objects that map to any relational database table.
