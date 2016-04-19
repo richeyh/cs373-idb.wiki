@@ -20,3 +20,4 @@
     * [Carina](https://github.com/richeyh/cs373-idb/wiki/Hosting#carina-by-rackspace)
     * [Domain](https://github.com/richeyh/cs373-idb/wiki/Hosting#domain)
 9. [Testing](https://github.com/richeyh/cs373-idb/wiki/Unit-Tests)
+10. [User Stories](https://github.com/richeyh/cs373-idb/wiki/User-Stories)
