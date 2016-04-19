@@ -3,6 +3,7 @@
 
 ##What is Scrum?
 In an Agile environment, a team made up of a product owner, a scrum master, and a team of developers. Instead of the traditional waterfall method, the team works for a short period of time (sprint) towards producting a potentially shipable product. The product owner represents the client and writes user stories, goals the client wants to accomplish, and prioritizes them on a product backlog. The scrum master then takes this product backlog and keeps the team on task by removing all impediments. The scrum master keeps track of the team through quick daily scrum meetings where team members answer three questions:
+
 1. What did I do yesterday that helped the development team meet the sprint goal?
 
 2. What will I do today to help the development team meet the sprint goal?
