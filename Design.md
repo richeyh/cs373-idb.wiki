@@ -39,3 +39,9 @@ The IBDB.ME API has two data models: Book and Author. The user can request the e
 For more information about the JSON format or to gain a better understanding of its syntax, visit [JSON.org](http://json.org/)
 
 #Search Capability
+
+Search was built using [Whoosh](https://pypi.python.org/pypi/Whoosh/). A very comprehensive python library built in pure python for searching data. This tool was then put hand and hand with whoosh-sqlalchmey laid out in the following [guide](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-x-full-text-search) by Miguel. 
+
+There were a few issues with this approach first off miguel actually had to patch the standard pip version of whoosh-sqlalchmey for python 3 because it was having issues. This version can be found [here](https://github.com/miguelgrinberg/flask-whooshalchemy.git). 
+
+Second issue was that whoosh does not handle the AND and OR sorting required for this part of the project so these had to be written manually. After this was done we created an interface so that both objects could be returned and displayed in one list. We accomplished this by writing get_html and get_link functions so that no matter what object we had we would have a valid way to display it and a way to get the link without having to do if's to test for the type of the objects we have in the list.   
