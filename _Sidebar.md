@@ -6,6 +6,7 @@
 4. [Design](https://github.com/richeyh/cs373-idb/wiki/Design)
     * [Data Scraping](https://github.com/richeyh/cs373-idb/wiki/Design#data-scraping)
     * [RESTful API](https://github.com/richeyh/cs373-idb/wiki/Design#restful-api)
+    * [Search Capability](https://github.com/richeyh/cs373-idb/wiki/Design#search-capability)
 5. [Data Models](https://github.com/richeyh/cs373-idb/wiki/Data-Models)
 6. [Front-End](https://github.com/richeyh/cs373-idb/wiki/Front-End)
     * [Bootstrap](https://github.com/richeyh/cs373-idb/wiki/Front-End#design)
