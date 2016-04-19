@@ -43,6 +43,8 @@ For more information about the JSON format or to gain a better understanding of 
 
 #Search Capability
 
+<p align="center"><img src="https://github.com/richeyh/cs373-idb/blob/dev/app/static/images/search.png" width="400" /></p>
+
 Search was built using [Whoosh](https://pypi.python.org/pypi/Whoosh/). A very comprehensive python library built in pure python for searching data. This tool was then put hand and hand with whoosh-sqlalchmey laid out in the following [guide](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-x-full-text-search) by Miguel. 
 
 There were a few issues with this approach first off miguel actually had to patch the standard pip version of whoosh-sqlalchmey for python 3 because it was having issues. This version can be found [here](https://github.com/miguelgrinberg/flask-whooshalchemy.git). 
