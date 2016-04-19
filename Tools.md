@@ -4,7 +4,7 @@
 * **Collaboration**
     * [Slack](https://slack.com/) - An instant messaging and collaboration tool, Slack provides a perfect for a development team. It can be integrated with other tools such as Travis CI, Trello, Google Calendar, Google Hangouts and Github for instant updates on the status of the project.
     * [Github](https://github.com/) - Collaboration is possible through the use of Github. This tools provides issue tracking and a history of code changes with the ability to restore the code source to a previous version. 
-    * [PlanItPoker](http://www.planitpoker.com/) - PlanItPoker...
+    * [PlanIT Poker](http://www.planitpoker.com/) - PlanItPoker is a consensus-based tool for estimating development goals in software development.
 * **Database**
     * [SQLAlchemy](http://www.sqlalchemy.org/) - SQlAlchemy claims to give developers the "full power and flexibility of SQL." This database platform is designed with efficiency and performance with the use of a simple and Pythonic domain language. SQLAlchemy is known for its object-relational mapper (ORM) that provides the data mapper pattern, enabling the object model and database schema to expand in a clean, but separate path from the start. 
 * **Front-end**
