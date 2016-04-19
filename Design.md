@@ -37,3 +37,5 @@ The IBDB.ME API has two data models: Book and Author. The user can request the e
 * To request for a single author by its id: ```http://ibdb.me/api/authors/{author_id}``` This will return information about the author with the specified id in JSON format.
 
 For more information about the JSON format or to gain a better understanding of its syntax, visit [JSON.org](http://json.org/)
+
+#Search Capability
