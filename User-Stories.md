@@ -16,6 +16,9 @@ You can see here that this user story has the following characteristics:
 * contains enough information to convey the needs of the feature
 
 ##Planitpoker
+
+<p align="center"><img src="http://www.planitpoker.com/Content/landing.png" width="500"/></p>
+
 [PlanITpoker](http://www.planitpoker.com/) is a free tool used by a team working in an agile/scrum environment to estimate user stories.
 
 
