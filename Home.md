@@ -17,7 +17,7 @@
 * Collaboration
     * [Slack](https://slack.com/)
     * [Github](https://github.com/)
-    * [Trello](https://trello.com/)
+    * [PlanIT Poker](http://planitpoker.com/)
 * Front-end
     * [Bootstrap](http://getbootstrap.com/)
     * [Flask](http://flask.pocoo.org/)
