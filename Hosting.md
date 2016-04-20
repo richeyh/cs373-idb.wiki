@@ -17,6 +17,9 @@ The Toolbox includes:
 Then create a [Docker Hub](https://hub.docker.com/) account to build and ship Docker images.
 
 ##Carina by Rackspace
+
+![Carina by Rackspace](https://657cea1304d5d92ee105-33ee89321dddef28209b83f19f06774f.ssl.cf1.rackcdn.com/carina-logo-69ecb9689d028f8d8f0db1caad4b95472040cb3af32104bbc98716fe2088dca4.svg)
+
 Carina is a Docker Swarm solution hosted in the cloud by Rackspace. It allows you to quickly host and run Docker containers on their hardware. To host a web application on Carina, create an account at [Carina](https://getcarina.com/).
 
 ###Create and Connect to the Cluster
