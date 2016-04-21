@@ -41,4 +41,28 @@ def test_author_to_dict_1(self):
         self.assertEqual(testauthor.first_name, dictauthor['first_name'])
 ```
 
+
+The fifth method being tested is the get_html() method; it was tested by creating arbitrary model objects to see if the "searched" terms were found and bolded.
+
+```python
+def test_author_get_html_1(self):
+    with app.app_context():
+        testauthor = Author(id=1, first_name='Anthony', last_name='Doerr')
+        htmlauthor = testauthor.get_html('anthony')
+        self.assertEqual(
+            "<td>Anthony Doerr</td><td><b><i>anthony</i></b> </td>", htmlauthor)
+
+```
+
+The sixth method being tested is the get_link() method; it was tested by creating arbitrary model objects to see if the correct URL was being returned.
+
+```python
+def test_author_get_link_1(self):
+    with app.app_context():
+        testauthor = Author(id=1, first_name='Anthony', last_name='Doerr')
+        linkauthor = testauthor.get_link()
+        self.assertEqual("/author/1", linkauthor)
+```
+
+
 Similar tests were written for the Book model. These unit tests make sure that queries will give us the correct results with expected values. Coverage3 shows us how much of the code is actually executed and tested.  
