@@ -18,6 +18,8 @@
     * [Slack](https://slack.com/)
     * [Github](https://github.com/)
     * [PlanIT Poker](http://planitpoker.com/)
+* Database
+    * [SQLAlchemy](http://www.sqlalchemy.org/)
 * Front-end
     * [Bootstrap](http://getbootstrap.com/)
     * [Flask](http://flask.pocoo.org/)
