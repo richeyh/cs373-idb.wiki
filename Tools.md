@@ -17,6 +17,7 @@
 * **Server/Hosting**
     * [Namecheap](https://nc.me/) - Namecheap provides easy and affordable domains and hosting services. For students, they offer a free domain name for a year.
     * [Carina by Rackspace](http://getcarina.com/) - Carina is "an easy-to-use, instant-on, native container environment." It is built on the open-source Rackspace's Docker Swarm project with the advantage of using LXC containers instead of VM hosts. As of Spring 2016, Carina is in public beta and allows users to have a maximum of 3 clusters per account with a maximum of 3 segments per cluster. Each segment contains 20 GB of disk space, 4 GB of memory, and around 2 vCPUs. 
+    * [Docker](https://www.docker.com/) - [Wiki page of Docker](https://github.com/richeyh/cs373-idb/wiki/Hosting#docker)
 * **Testing**
     * [Coverage](https://coverage.readthedocs.org/en/coverage-4.0.2/) - Coverage is a tool used in testing to make sure all code written has been tested for functionality. It is typically run on command line/terminal and give a result containing the percentage of code covered by the unit test provided and which lines need to be tested. 
 * **Other**
